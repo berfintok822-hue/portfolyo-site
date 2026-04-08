@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kisisel Portfolyo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Portfolyo</div>
+            <ul class="nav-links">
+                <li><a href="#hakkimda">Hakkımda</a></li>
+                <li><a href="#yetenekler">Yetenekler</a></li>
+                <li><a href="#projeler">Projeler</a></li>
+                <li><a href="#iletisim">İletişim</a></li>
+            </ul>
+            <button id="temaButon" class="tema-buton">🌙</button>
+        </nav>
+    </header>
+    <main>
+        <!-- Hakkımda -->
+        <section id="hakkimda" class="bolum">
+            <div class="profil-container">
+                <img src="https://placehold.co/150x150?text=Berfin" alt="Profil Foto" class="profil-foto">
+                <div class="hakkimda-bilgi">
+                    <!-- <h1 id="typewriter">Berfin Tok</h1> -->
+                    <p>Kisa biyografi: Gümüşhane üniversitesi bilgisayar programcılığı bölümü 2.sınıf öğrencisiyim İstanbulda yaşıyorum 20 yaşındayım </p>
+                    <p>Kariyer hedefleri: Özel bir şirkette kendimi geliştirip kariyerimi güçlendirip daha iyi şirketlerde çalışmak istiyorum</p>
+                    <p>Egitim: Gümüşhane Üniversitesi Bilgisayar Programcılığı Bölümü 2.sınıf</p>
+                </div>
+            </div>
+        </section>
+        <!-- Yetenekler ve Eğitim -->
+        <section id="yetenekler" class="bolum">
+            <h2>Yetenekler & Egitim</h2>
+            <div class="yetenekler-container">
+                <div class="egitim">
+                    <h3>Bölüm</h3>
+                    <p>Bilgisayar Programcılığı</p>
+                    <h3>Dersler</h3>
+                    <ul>
+                        <li>İnternet Programcılığı</li>
+                        <li>Nesne Tabanlı Programlama</li>
+                        <li>Görsel Programlama</li>
+                    </ul>
+                </div>
+                <div class="teknik-yetenekler">
+                    <h3>Teknik Yetenekler</h3>
+                    <div class="yetenekler-cizelge">
+                        <div class="daire-yetenek">
+                            <svg viewBox="0 0 36 36" class="circular-chart html">
+                                <path class="circle-bg" d="M18 2.0845
+                                    a 15.9155 15.9155 0 0 1 0 31.831
+                                    a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                                <path class="circle" stroke-dasharray="70, 100" d="M18 2.0845
+                                    a 15.9155 15.9155 0 0 1 0 31.831
+                                    a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                                <text x="18" y="20.35" class="percentage">70%</text>
+                            </svg>
+                            <span>HTML</span>
+                        </div>
+                        <div class="daire-yetenek">
+                            <svg viewBox="0 0 36 36" class="circular-chart css">
+                                <path class="circle-bg" d="M18 2.0845
+                                    a 15.9155 15.9155 0 0 1 0 31.831
+                                    a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                                <path class="circle" stroke-dasharray="60, 100" d="M18 2.0845
+                                    a 15.9155 15.9155 0 0 1 0 31.831
+                                    a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                                <text x="18" y="20.35" class="percentage">60%</text>
+                            </svg>
+                            <span>CSS</span>
+                        </div>
+                        <div class="daire-yetenek">
+                            <svg viewBox="0 0 36 36" class="circular-chart js">
+                                <path class="circle-bg" d="M18 2.0845
+                                    a 15.9155 15.9155 0 0 1 0 31.831
+                                    a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                                <path class="circle" stroke-dasharray="60, 100" d="M18 2.0845
+                                    a 15.9155 15.9155 0 0 1 0 31.831
+                                    a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                                <text x="18" y="20.35" class="percentage">60%</text>
+                            </svg>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Projeler -->
+        <section id="projeler" class="bolum">
+            <h2>Projeler</h2>
+            <div class="filtreler">
+                <button class="filtre-buton aktif" data-kategori="tum">Tumu</button>
+                <button class="filtre-buton" data-kategori="web">Web</button>
+                <button class="filtre-buton" data-kategori="mobil">Mobil</button>
+            </div>
+            <div id="projeKartlar" class="proje-kartlar"></div>
+        </section>
+        <!-- iletişim -->
+        <section id="iletisim" class="bolum">
+            <h2>İletişim</h2>
+            <div class="iletisim-container">
+                <p>Email: <a href="mailto:berfintok822@gmail.com">berfintok822@gmail.com</a></p>
+                <p>GitHub: <a href="https://github.com/berfintok822-hue" target="_blank">github.com/berfintok822-hue</a></p>
+                <div class="sosyal-ikonlar">
+                    <a href="https://www.instagram.com/brfn_tk/" title="Instagram" target="_blank"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt="Instagram" class="ikon"></a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Ogrenci Portfolyo</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
